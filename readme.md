@@ -90,29 +90,6 @@ unified-risk-engine/
 ├── unified_risk_engine.ipynb                # Master WQU ADSL quantitative notebook
 └── docs/
     └── methodology_and_assumptions_log.md   # Detailed regulatory & modeling reference log
-```
-
-### Local Installation & Execution
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/<your-username>/unified-risk-engine.git
-   cd unified-risk-engine
-   ```
-2. **Create and activate a virtual environment:**
-   ```bash
-   python -m venv venv
-   source venv/Scripts/activate   # Windows Git Bash
-   # source venv/bin/activate     # macOS / Linux
-   ```
-3. **Install dependencies:**
-   ```bash
-   pip install -r requirements.txt
-   ```
-4. **Launch Jupyter / VS Code:**
-   Open `unified_risk_engine.ipynb`, select the `venv` Python kernel, and run cells sequentially.
-
----
 
 ## 6. Author
 
